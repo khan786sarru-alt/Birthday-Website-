@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday ✨ My Sister</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --bg-soft: #121622;
+      --accent: #ff6ec7;
+      --accent-2: #6ee7ff;
+      --text: #e8ebf1;
+      --muted: #9aa3b2;
+      --glass: rgba(255,255,255,0.06);
+      --blur: blur(16px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      background: radial-gradient(1200px 600px at 70% -10%, #1b2040, transparent),
+                  radial-gradient(800px 400px at 10% 90%, #401b2f, transparent),
+                  var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 8vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+    }
+
+    .center {
+      text-align: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 720px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    .glass {
+      background: var(--glass);
+      backdrop-filter: var(--blur);
+      border-radius: 20px;
+      padding: 40px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* Floating particles */
+    .particle {
+      position: fixed;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      opacity: 0.6;
+      animation: float 12s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      from { transform: translateY(110vh) scale(0.8); }
+      to { transform: translateY(-10vh) scale(1.2); }
+    }
+
+    /* Button */
+    .btn {
+      margin-top: 40px;
+      padding: 16px 36px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #000;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 10px 40px rgba(255,110,199,0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 20px 60px rgba(255,110,199,0.45);
+    }
+
+    /* Fade-in on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Typewriter */
+    .type {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: var(--text);
+      margin-top: 20px;
+    }
+
+    footer {
+      padding: 60px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating particles -->
+  <script>
+    for (let i = 0; i < 30; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.animationDuration = 8 + Math.random() * 10 + 's';
+      p.style.opacity = Math.random();
+      document.body.appendChild(p);
+    }
+  </script>
+
+  <!-- HERO -->
+  <section class="center">
+    <h1>Happy Birthday,<br><span class="accent">My Soul Sister <b><i>{Ameena Khan}</i></b></span> 🎉</h1>
+    <p style="margin-top:30px">
+      This isn’t just a website.<br>
+      It’s a moment. A feeling. Something made just for you.
+    </p>
+    <button class="btn" onclick="document.getElementById('journey').scrollIntoView()">Begin the Journey ✨</button>
+  </section>
+
+  <!-- MESSAGE -->
+  <section id="journey" class="center">
+    <div class="glass reveal">
+      <h2>Today is about <span class="accent">you</span></h2>
+      <p>
+        Another year of your laugh, your kindness, your magic.<br><br>
+        The way you make ordinary moments feel lighter.
+        The way your presence changes the room without trying.
+        This is my quiet way of saying: you matter more than you know.
+      </p>
+    </div>
+  </section>
+
+  <!-- TYPEWRITER SECTION -->
+  <section class="center">
+    <h2 class="reveal">A few things I hope you never forget</h2>
+    <div class="type" id="typeText"></div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="center">
+    <div class="glass reveal">
+      <h2>Here’s to your next chapter ✨</h2>
+      <p>
+        May this year bring you unexpected happiness,<br>
+        gentle growth, late-night laughter,<br>
+        and someone who always chooses you.
+        <br><br>
+        Happy Birthday Dear Sis. Truly.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Made with intention, care, and a little bit of courage 💖
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    reveals.forEach(r => observer.observe(r));
+
+    // Typewriter
+    const messages = [
+      "You are more than enough.",
+      "Your smile changes days.",
+      "You deserve soft love and big dreams.",
+      "You are never hard to care about."
+    ];
+
+    let index = 0;
+    let char = 0;
+    const speed = 60;
+    const el = document.getElementById("typeText");
+
+    function typeLoop() {
+      if (char < messages[index].length) {
+        el.innerHTML += messages[index].charAt(char);
+        char++;
+        setTimeout(typeLoop, speed);
+      } else {
+        setTimeout(() => {
+          el.innerHTML = "";
+          char = 0;
+          index = (index + 1) % messages.length;
+          typeLoop();
+        }, 2000);
+      }
+    }
+
+    typeLoop();
+  </script>
+
+</body>
+</html>
